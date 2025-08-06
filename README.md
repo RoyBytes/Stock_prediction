@@ -1,0 +1,1 @@
+This a Stock prediction project of different companies for next 30 days using deep learning. We have trained and developed a LSTM model on time series analysis using Tensorflow and Keras deep learning Python frameworks.
